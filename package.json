@@ -17,7 +17,7 @@
   "dependencies": {
     "@ionic/core": "4.10.3",
     "@stencil/sass": "1.1.1",
-    "pre-commit": "^1.2.2",
+    "pre-commit": "^2.0.0",
     "prettier": "^1.17.1"
   },
   "devDependencies": {
